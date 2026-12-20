@@ -6,3 +6,4 @@ def final_price(amount: int) -> int:
         return amount * 95 // 100
 
     return amount
+    
